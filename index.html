@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather Dashboard</title>
+  <script type="module" crossorigin src="/assets/index-B54SyhTQ.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Bbii-q5z.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+<div>☰</div>
+<div>📍</div>
+<div>☁</div>
+<div>⚡</div>
+<div>⚙</div>
+</div>
+
+
+<div class="main">
+
+<!-- TOPBAR -->
+<div class="topbar">
+<input id="cityInput" placeholder="Search city">
+<button id="searchBtn">Search</button>
+</div>
+
+
+<div class="grid">
+
+<!-- WEATHER CARD -->
+<div class="weather-card">
+<h3 id="cityName">City</h3>
+
+<div class="weather-main">
+<img id="icon">
+<h1 id="temp">--°C</h1>
+</div>
+
+<p id="condition"></p>
+
+<div class="range">
+<p>Humidity: <span id="humidity"></span>%</p>
+<p>Wind: <span id="wind"></span> km/h</p>
+</div>
+</div>
+
+
+<!-- HIGHLIGHTS -->
+<div class="highlight-card">
+
+<h3>Today's Highlights</h3>
+
+<div class="highlight-grid">
+
+<div class="box">
+<h4>Wind Status</h4>
+<p id="windBox">--</p>
+</div>
+
+<div class="box">
+<h4>Humidity</h4>
+<p id="humidityBox">--</p>
+</div>
+
+<div class="box">
+<h4>Pressure</h4>
+<p id="pressureBox">--</p>
+</div>
+
+<div class="box">
+<h4>Visibility</h4>
+<p id="visibilityBox">--</p>
+</div>
+
+</div>
+</div>
+
+
+<!-- HOURLY FORECAST -->
+<div class="hourly-card">
+<h3>Today / Week</h3>
+<div id="hourly" class="hourly"></div>
+</div>
+
+
+<!-- SUN CARD -->
+<div class="sun-card">
+
+<h3>Sun</h3>
+
+<p>Sunrise: <span id="sunrise"></span></p>
+<p>Sunset: <span id="sunset"></span></p>
+
+</div>
+
+
+<!-- OTHER CITIES -->
+<div class="cities-card">
+
+<h3>Other Cities</h3>
+
+<div class="cities">
+
+<div class="city">
+<h4>London</h4>
+<p id="londonTemp"></p>
+</div>
+
+<div class="city">
+<h4>Tokyo</h4>
+<p id="tokyoTemp"></p>
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+<div id="error" class="error"></div>
+
+</body>
+</html>
